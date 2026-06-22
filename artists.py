@@ -1,0 +1,72 @@
+ARTISTS = {
+    "Thailand": [
+        "Korapat_Kirdpan",            
+        "Norawit_Titicharoenrak",     
+        "Nattawat_Jirochtikul",       
+        "Naravit_Lertratkosum",      
+        "Phuwin_Tangsakyuen",        
+        "Archen_Aydin",              
+        "Natachai_Boonprasert",      
+        "Jiratchapong_Srisang",      
+        "Kasidet_Plookphol",         
+        "Thanawat_Rattanakitpaisan",   
+        "Kanaphan_Puitrakul",           
+        "Tawan_Vihokratana",           
+        "Thitipoom_Techaapaikhun",    
+        "Jumpol_Adulkittiporn",       
+        "Atthaphan_Phunsawat",         
+        "Perawat_Sangpotirat",          
+        "Prachaya_Ruangroj",           
+        "Vachirawit_Chivaaree",         
+        "Metawin_Opas-iamkajorn",        
+        "Chimon_Wachirawit_Ruangwiwat", 
+        "Pluem_Purim_Rattanaruangwattana",
+        "Trai_Nimtawat",               
+        "Pathitta_Pornchumroenrut",    
+        "Tipnaree_Weerawatnodom",       
+        "Pattranite_Limpatiyakorn",     
+        "Film_Rachanun_Mahawan",        
+        "Tu_Tontawan_Tantivejakul",     
+        "Chanikarn_Tangkabodee",       
+        "Kay_Lertsittichai",           
+        "Aou_Thanaboon_Kiatniran"      
+    ],
+
+    "South Korea": [
+        "Jungkook",
+        "V_(singer)",
+        "Jimin",
+        "Jin_(singer)",
+        "Suga",
+        "RM_(musician)",
+        "J-Hope",
+
+        "Jennie",
+        "Jisoo",
+        "Rosé_(singer)",
+        "Lisa_(rapper)",
+
+        "Karina_(singer)",
+        "Winter_(singer)",
+        "Giselle_(rapper)",
+        "Ningning",
+
+        "Jang_Wonyoung",
+        "Ahn_Yujin",
+        "Rei_(singer)",
+        "Liz_(singer)",
+        "Leeseo",
+
+        "Cha_Eun-woo",
+        "Kim_Mingyu_(singer)",
+        "Yeonjun",
+        "Soobin_(singer)",
+        "Beomgyu",
+        "HueningKai",
+
+        "Bang_Chan",
+        "Hyunjin_(singer)",
+        "Felix_(rapper)",
+        "Lee_Know"
+    ]
+}
