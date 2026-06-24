@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Star Reminder</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>Idol Birthday Reminder</h1>
+        <p>Track your favorite artists and receive birthday notifications by email. by dndxray :)</p>
+        <div class="card">
+            <label>Email</label>
+            <input
+                type="email"
+                placeholder="example@gmail.com"
+            >
+            <label>Country</label>
+            <select id="countrySelect">
+                <option value="Thailand">Thailand</option>
+                <option value="South Korea">South Korea</option>
+            </select>
+            <button>Subscribe</button>
+        </div>
+        <h2>Artists</h2>
+        <div id="artistList"></div>
+    </div>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
