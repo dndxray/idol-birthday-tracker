@@ -79,12 +79,8 @@ Birth Date: {artist['birth_date']}
             )
 
             server.send_message(msg)
-
             server.quit()
-
-            print(
-                f"Email sent to {subscriber['email']}"
-            )
+            print(f"Email sent to {subscriber['email']}")
 
     cursor.close()
     conn.close()

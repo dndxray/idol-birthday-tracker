@@ -1,23 +1,13 @@
-const countrySelect =
-document.getElementById("countrySelect");
+const countrySelect = document.getElementById("countrySelect");
+const artistList = document.getElementById("artistList");
 
-const artistList =
-document.getElementById("artistList");
-
+// artis berdasarkan negara 
 async function loadArtists(country){
-
-    const response =
-    await fetch(
-        `/artists?country=${encodeURIComponent(country)}`
-    );
-
-    const artists =
-    await response.json();
+    const response =await fetch(`/artists?country=${encodeURIComponent(country)}`);
+    const artists = await response.json();
 
     artistList.innerHTML = "";
-
     artists.forEach(artist => {
-
         artistList.innerHTML += `
             <div class="artist-card">
                 <h3>${artist.name}</h3>
@@ -26,34 +16,18 @@ async function loadArtists(country){
         `;
     });
 }
-
-countrySelect.addEventListener(
-    "change",
-    () => {
+countrySelect.addEventListener("change",() => {
         loadArtists(countrySelect.value);
     }
 );
+const button = document.querySelector("button");
 
+// event listener untuk tombol subscribe
+button.addEventListener("click",async () => {
+        const email =document.querySelector("input[type='email']").value;
+        const country =document.getElementById("countrySelect").value;
 
-const button =
-document.querySelector("button");
-
-button.addEventListener(
-    "click",
-    async () => {
-
-        const email =
-        document.querySelector(
-            "input[type='email']"
-        ).value;
-
-        const country =
-        document.getElementById(
-            "countrySelect"
-        ).value;
-
-        const response =
-        await fetch("/subscribe", {
+        const response =await fetch("/subscribe", {
             method: "POST",
             headers: {
                 "Content-Type":
@@ -64,12 +38,9 @@ button.addEventListener(
                 country
             })
         });
-
-        const result =
-        await response.json();
-
+        const result =await response.json();
         alert(result.message);
     }
 );
-
+// list artis awal page (default)
 loadArtists("Thailand");
